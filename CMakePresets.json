@@ -1,0 +1,60 @@
+{
+	"version": 6,
+	"configurePresets": [
+		{
+			"name": "core-debug",
+			"generator": "Ninja",
+			"binaryDir": "${sourceDir}/build/core-debug",
+			"cacheVariables": {
+				"CMAKE_BUILD_TYPE": "Debug",
+				"TIDE_BUILD_DESKTOP": false
+			}
+		},
+		{
+			"name": "core-release",
+			"generator": "Ninja",
+			"binaryDir": "${sourceDir}/build/core-release",
+			"cacheVariables": {
+				"CMAKE_BUILD_TYPE": "Release",
+				"TIDE_BUILD_DESKTOP": false
+			}
+		},
+		{
+			"name": "desktop-release",
+			"generator": "Ninja",
+			"binaryDir": "${sourceDir}/build/desktop-release",
+			"cacheVariables": {
+				"CMAKE_BUILD_TYPE": "Release",
+				"TIDE_BUILD_DESKTOP": true
+			}
+		}
+	],
+	"buildPresets": [
+		{
+			"name": "core-debug",
+			"configurePreset": "core-debug"
+		},
+		{
+			"name": "core-release",
+			"configurePreset": "core-release"
+		},
+		{
+			"name": "desktop-release",
+			"configurePreset": "desktop-release"
+		}
+	],
+	"testPresets": [
+		{
+			"name": "core-debug",
+			"configurePreset": "core-debug"
+		},
+		{
+			"name": "core-release",
+			"configurePreset": "core-release"
+		},
+		{
+			"name": "desktop-release",
+			"configurePreset": "desktop-release"
+		}
+	]
+}

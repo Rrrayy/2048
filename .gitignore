@@ -1,0 +1,11 @@
+/build/
+/CMakeUserPresets.json
+*.user
+compile_commands.json
+/2048/
+/dist/
+/2048答辩PPT/
+/报告/
+/2-题目.docx
+/2048潮汐棋盘-课程设计文档.md
+/scratch_*.py
