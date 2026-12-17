@@ -71,6 +71,8 @@ core 不依赖 Qt，ai 只读取棋盘快照，app 负责异步搜索与过期�
 
 [构建](docs/BUILD.md) · [架构](docs/ARCHITECTURE.md) · [算法](docs/ALGORITHM.md) · [玩法](docs/GAMEPLAY.md) · [跑分](docs/BENCHMARK.md) · [变更](CHANGELOG.md)
 
-## 协议
+## 社区与许可
 
-项目暂未选择开源协议。确定后补充 LICENSE。
+[行为准则](CODE_OF_CONDUCT.md) · [贡献指南](CONTRIBUTING.md) · [安全策略](SECURITY.md)
+
+方格智算采用 [Apache License 2.0](LICENSE)（SPDX 标识符为 Apache-2.0）。第三方依赖遵循各自的许可条款。
